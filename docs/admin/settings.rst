@@ -153,6 +153,15 @@ Global Settings
   will slow searx reactivity (the result page may take the time specified in the
   timeout to load). Can be override by :ref:`settings engine`
 
+``max_request_timeout`` : optional
+  Upper limit on the search deadline in seconds. The default deadline is the
+  longest timeout among engines that will run for this search. Both this setting
+  and a caller's ``timeout_limit`` can shorten that deadline, but cannot extend
+  it. All workers share the same deadline measured from the start of the search,
+  rather than receiving a new budget when joined. Completed results are kept
+  when other engines time out. Empty selections have a zero deadline and do not
+  start workers.
+
 ``useragent_suffix`` :
   Suffix to the user-agent searx uses to send requests to others engines.  If an
   engine wish to block you, a contact info here may be useful to avoid that.
