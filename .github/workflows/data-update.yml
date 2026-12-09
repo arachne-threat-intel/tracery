@@ -23,14 +23,14 @@ jobs:
           - update_wikidata_units.py
     steps:
       - name: Checkout
-        uses: actions/checkout@v2
+        uses: actions/checkout@0717577d45739eb3c851188b29f50ed6c0b2194e # v2
 
       - name: Install Ubuntu packages
         run: |
           sudo ./utils/searx.sh install packages
 
       - name: Set up Python
-        uses: actions/setup-python@v2
+        uses: actions/setup-python@e9aba2c848f5ebd159c070c61ea2c4e2b122355e # v2
         with:
           python-version: '3.11'
           architecture: 'x64'
@@ -47,7 +47,7 @@ jobs:
 
       - name: Create Pull Request
         id: cpr
-        uses: peter-evans/create-pull-request@v3
+        uses: peter-evans/create-pull-request@18f7dc018cc2cd597073088f7c7591b9d1c02672 # v3
         with:
           token: ${{ secrets.DATA_PR_TOKEN }}
           commit-message: Update searx.data - ${{ matrix.fetch }}
