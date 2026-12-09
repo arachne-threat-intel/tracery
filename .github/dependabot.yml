@@ -8,3 +8,10 @@ updates:
       day: "friday"
     open-pull-requests-limit: 5
     target-branch: "main"
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "friday"
+    open-pull-requests-limit: 5
+    target-branch: "main"
