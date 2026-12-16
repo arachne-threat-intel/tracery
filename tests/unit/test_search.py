@@ -166,6 +166,10 @@ class SearchDeadlineTestCase(SearxTestCase):
         joins = []
 
         class Worker:
+            # search_multiple_requests() sets this from the engine name before
+            # start(), the same way production sets it on the real thread
+            _engine_name: str
+
             def __init__(self, target, args, name):
                 self.target, self.args, self.name = target, args, name
                 self.alive = True
