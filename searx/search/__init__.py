@@ -120,22 +120,12 @@ class Search:
             # update default_timeout
             default_timeout = max(default_timeout, processor.engine.timeout)
 
-        # adjust timeout
+        # Optional limits can shorten, but never extend, the engine deadline.
         actual_timeout = default_timeout
         query_timeout = self.search_query.timeout_limit
-
-        if max_request_timeout is None and query_timeout is None:
-            # No max, no user query: default_timeout
-            pass
-        elif max_request_timeout is None and query_timeout is not None:
-            # No max, but user query: From user query except if above default
-            actual_timeout = min(default_timeout, query_timeout)
-        elif max_request_timeout is not None and query_timeout is None:
-            # Max, no user query: Default except if above max
-            actual_timeout = min(default_timeout, max_request_timeout)
-        elif max_request_timeout is not None and query_timeout is not None:
-            # Max & user query: From user query except if above max
-            actual_timeout = min(query_timeout, max_request_timeout)
+        for timeout_limit in (max_request_timeout, query_timeout):
+            if timeout_limit is not None:
+                actual_timeout = min(actual_timeout, timeout_limit)
 
         logger.debug("actual_timeout={0} (default_timeout={1}, ?timeout_limit={2}, max_request_timeout={3})"
                      .format(actual_timeout, default_timeout, query_timeout, max_request_timeout))
