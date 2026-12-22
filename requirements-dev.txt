@@ -7,7 +7,7 @@ splinter==0.21.0
 selenium==4.49.0
 twine==7.0.0
 Pallets-Sphinx-Themes==2.5.0
-docutils==0.22
+docutils==0.23.1
 Sphinx==9.0.4
 sphinx-issues==6.0.0
 sphinx-jinja==2.0.2
