@@ -1,5 +1,6 @@
 # These all come from Searx, the project Tracery is forked from, and were already public there: example keys in
-# settings and documentation, keys that sites publish in their own pages, and strings that only look like keys.
+# settings and documentation, example IP addresses in old sample settings, keys that sites publish in their own pages, and
+# strings that only look like keys.
 03579c225ff34406879bbf3ec4d362815960b59b:searx/settings.yml:address-ip-address-in-setup-file:17
 03579c225ff34406879bbf3ec4d362815960b59b:searx/settings.yml:address-ip-address-in-setup-file:18
 1a82ed6f54a1e529485943d3f018b589d9b3aefc:searx/engines/www500px.py:generic-api-key:40
