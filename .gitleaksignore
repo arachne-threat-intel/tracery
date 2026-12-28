@@ -1,0 +1,25 @@
+# These all come from Searx, the project Tracery is forked from, and were already public there: example keys in
+# settings and documentation, keys that sites publish in their own pages, and strings that only look like keys.
+03579c225ff34406879bbf3ec4d362815960b59b:searx/settings.yml:address-ip-address-in-setup-file:17
+03579c225ff34406879bbf3ec4d362815960b59b:searx/settings.yml:address-ip-address-in-setup-file:18
+1a82ed6f54a1e529485943d3f018b589d9b3aefc:searx/engines/www500px.py:generic-api-key:40
+1cfe7f2a7543b2994a1afd0d81da1962d04423b0:docs/admin/settings.rst:generic-api-key:240
+1cfe7f2a7543b2994a1afd0d81da1962d04423b0:docs/admin/settings.rst:generic-api-key:258
+1cfe7f2a7543b2994a1afd0d81da1962d04423b0:docs/admin/settings.rst:generic-api-key:270
+1fcf066a8188b28eb644ea304a131d40b1b341eb:searx/settings.yml:address-ip-address-in-setup-file:28
+1fcf066a8188b28eb644ea304a131d40b1b341eb:searx/settings.yml:address-ip-address-in-setup-file:29
+4578575c284584a58cce0acd85f86bef2f49d77f:searx/settings.yml:generic-api-key:306
+4829a76aae8fa6af8d3f814ff780dc6e792b84e5:searx/data/bangs.json:sourcegraph-access-token:1271
+4829a76aae8fa6af8d3f814ff780dc6e792b84e5:searx/data/bangs.json:sourcegraph-access-token:43502
+4829a76aae8fa6af8d3f814ff780dc6e792b84e5:searx/data/bangs.json:sourcegraph-access-token:68787
+4829a76aae8fa6af8d3f814ff780dc6e792b84e5:searx/data/bangs.json:sourcegraph-access-token:7499
+4853a2980322ccd84597a6502dce3ca7f5c76af0:docs/admin/settings.rst:generic-api-key:304
+4853a2980322ccd84597a6502dce3ca7f5c76af0:docs/admin/settings.rst:generic-api-key:317
+4853a2980322ccd84597a6502dce3ca7f5c76af0:docs/admin/settings.rst:generic-api-key:334
+4853a2980322ccd84597a6502dce3ca7f5c76af0:docs/admin/settings.rst:generic-api-key:351
+76606e73725636288aa8d99166b855c4e79e3733:searx/settings.yml:generic-api-key:1385
+78d3f3d6b116e0aca8af8b939d5a98ea74bb8de3:searx/settings.yml:generic-api-key:314
+829948b85df0510e331372bcd60cb31db9c96a5c:searx/settings.yml:generic-api-key:3
+b4b81a5e1a74f03926e3c2e6f8c5fade99f7eabb:docs/admin/settings.rst:generic-api-key:280
+d05c676ed5b1dc5372b1cb380740161b3613f7cc:searx/settings.yml:generic-api-key:308
+f97b4ff7b6607f4da66bc0f67b14b29317011cd2:searx/engines/youtube_noapi.py:gcp-api-key:31
