@@ -77,4 +77,5 @@ it. For a real one, a maintainer decides how to clear it.
 
 The scan doesn't find everything. It looks for a plain IP address only in scripts and settings files such as `.sh` and
 `.yml`, so check other files, including documents, Python, JavaScript, HTML and JSON, yourself. It also misses text saved
-as UTF-16, binary files, and anything in a commit message or a pull request's text.
+as UTF-16, binary files, and anything in a commit message or a pull request's text. It skips some files completely,
+including SVG images, lock files such as `package-lock.json`, and jQuery and Bootstrap files, so check those yourself.
