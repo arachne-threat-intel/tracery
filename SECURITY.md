@@ -69,9 +69,12 @@ Use Git 2.43 or later. If a line is marked `ERR`, the scan didn't finish, even i
   A comment on the same line stops the fingerprint working. Leave out the commit ID at the start, because merging can
   change it: `docs/example.md:address-login-at-ip-address:12`, not
   `1a2b3c...:docs/example.md:address-login-at-ip-address:12`. If the line has moved since, list its current number too.
+  The scan then ignores anything the same rule finds on that line of that file, even a different value added later, so
+  check changes to that line yourself.
 
 The check keeps failing while the value is in the branch's commits. For a made-up value, listing the fingerprint clears
 it. For a real one, a maintainer decides how to clear it.
 
-The scan doesn't find everything. It misses a plain IP address in a document or in Python code, text saved as UTF-16,
-binary files, and anything in a commit message or a pull request's text.
+The scan doesn't find everything. It looks for a plain IP address only in scripts and settings files such as `.sh` and
+`.yml`, so check other files, including documents, Python, JavaScript, HTML and JSON, yourself. It also misses text saved
+as UTF-16, binary files, and anything in a commit message or a pull request's text.
